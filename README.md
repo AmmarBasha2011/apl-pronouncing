@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pronouncing للغة APL
 
 مكتبة pronouncing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pronouncing`.
